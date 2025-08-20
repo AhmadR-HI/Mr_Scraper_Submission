@@ -1,8 +1,16 @@
 # Mr_Scraper_Submission
-web AI Chatbot that Scrape web
 
-To run the Code run the server back end on your terminal:
+A web-based AI chatbot that scrapes websites and provides structured insights.
+
+## Run the Project
+
+Start the backend server and the frontend web interface:
+
+```
 uvicorn main:app --reload
+```
 
-Then run the front end web:
+# In another terminal, start the frontend web interface
+```
 streamlit run streamlit_app.py
+```
